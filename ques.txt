@@ -1,2 +1,5 @@
 Line sweep: https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/description/
 
+# check problems on algo monster
+Basically an easier version of https://algo.monster/liteproblems/1804 with
+only insert(word) and countWordsStartingWith(prefix)
